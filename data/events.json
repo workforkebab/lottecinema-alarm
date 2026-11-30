@@ -893,5 +893,28 @@
     "title": "<폴2데드포인트> 3차 무비싸다구",
     "updated_at_kst": "2026-11-30T10:10:17+09:00",
     "web_url": "https://www.lottecinema.co.kr/NLCHS/Event/EventTemplateSpeedMulti?eventId=501210016926130"
+  },
+  "501210016926131": {
+    "event_id": "501210016926131",
+    "image_urls": [
+      "https://cf.lottecinema.co.kr/Media/Event/da1e581dd08f40c7b514271575e297cf.jpg"
+    ],
+    "mobile_url": "https://www.lottecinema.co.kr/NLCMW/Event/EventTemplateSpeedMulti?eventId=501210016926131",
+    "movie_title": "아름다운 초저녁달",
+    "progress_end_date": "2026-12-06",
+    "progress_start_date": "2026-11-30",
+    "schedules": [
+      {
+        "notified_5m": false,
+        "notified_60m": false,
+        "open_time_kst": "2026-11-30T16:00:00+09:00",
+        "price_info": "0원 관람권 (선착순 645명 - 마감)",
+        "round_label": "무비싸다구 오픈"
+      }
+    ],
+    "summary": "0원 관람권 (선착순 645명 - 마감)",
+    "title": "<아름다운초저녁달> 3차 무비싸다구",
+    "updated_at_kst": "2026-11-30T20:39:02+09:00",
+    "web_url": "https://www.lottecinema.co.kr/NLCHS/Event/EventTemplateSpeedMulti?eventId=501210016926131"
   }
 }
