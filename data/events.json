@@ -868,5 +868,29 @@
     "title": "<머지않아이별입니다> 무비싸다구",
     "updated_at_kst": "2026-11-27T16:26:17+09:00",
     "web_url": "https://www.lottecinema.co.kr/NLCHS/Event/EventTemplateSpeedMulti?eventId=501210016926129"
+  },
+  "501210016926130": {
+    "event_id": "501210016926130",
+    "image_urls": [
+      "https://cf.lottecinema.co.kr/Media/Event/f3f3e2d640274c16a1fd4e08c6796b1c.jpg"
+    ],
+    "mobile_url": "https://www.lottecinema.co.kr/NLCMW/Event/EventTemplateSpeedMulti?eventId=501210016926130",
+    "movie_title": "폴2: 데드포인트",
+    "progress_end_date": "2026-12-07",
+    "progress_start_date": "2026-12-01",
+    "schedules": [
+      {
+        "notified_5m": false,
+        "notified_60m": false,
+        "notified_new": true,
+        "open_time_kst": "2026-12-01T14:00:00+09:00",
+        "price_info": "2,000원 관람권 (선착순 1,000명 / 잔여 1,000매)",
+        "round_label": "무비싸다구 오픈"
+      }
+    ],
+    "summary": "2,000원 관람권 (선착순 1,000명 / 잔여 1,000매)",
+    "title": "<폴2데드포인트> 3차 무비싸다구",
+    "updated_at_kst": "2026-11-30T10:10:17+09:00",
+    "web_url": "https://www.lottecinema.co.kr/NLCHS/Event/EventTemplateSpeedMulti?eventId=501210016926130"
   }
 }
