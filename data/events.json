@@ -942,5 +942,53 @@
     "title": "<슬픈열대> 3차 무비싸다구",
     "updated_at_kst": "2026-12-01T11:05:07+09:00",
     "web_url": "https://www.lottecinema.co.kr/NLCHS/Event/EventTemplateSpeedMulti?eventId=501210016926132"
+  },
+  "501210016926133": {
+    "event_id": "501210016926133",
+    "image_urls": [
+      "https://cf.lottecinema.co.kr/Media/Event/7bb01bff40944f358e38a18ce9a3c4fa.jpg"
+    ],
+    "mobile_url": "https://www.lottecinema.co.kr/NLCMW/Event/EventTemplateSpeedMulti?eventId=501210016926133",
+    "movie_title": "헥스: 마녀왕국",
+    "progress_end_date": "2026-12-09",
+    "progress_start_date": "2026-12-03",
+    "schedules": [
+      {
+        "notified_5m": false,
+        "notified_60m": false,
+        "notified_new": true,
+        "open_time_kst": "2026-12-03T14:00:00+09:00",
+        "price_info": "0원 관람권 (선착순 350명 / 잔여 350매)",
+        "round_label": "무비싸다구 오픈"
+      }
+    ],
+    "summary": "0원 관람권 (선착순 350명 / 잔여 350매)",
+    "title": "<헥스마녀왕국> 2차 무비싸다구",
+    "updated_at_kst": "2026-12-02T23:03:19+09:00",
+    "web_url": "https://www.lottecinema.co.kr/NLCHS/Event/EventTemplateSpeedMulti?eventId=501210016926133"
+  },
+  "501210016926134": {
+    "event_id": "501210016926134",
+    "image_urls": [
+      "https://cf.lottecinema.co.kr/Media/Event/28fc251134cb43cfafca9e0fe35df92b.jpg"
+    ],
+    "mobile_url": "https://www.lottecinema.co.kr/NLCMW/Event/EventTemplateSpeedMulti?eventId=501210016926134",
+    "movie_title": "펭구와 친구들: 얼음꽁꽁 어드벤처",
+    "progress_end_date": "2026-12-09",
+    "progress_start_date": "2026-12-03",
+    "schedules": [
+      {
+        "notified_5m": false,
+        "notified_60m": false,
+        "notified_new": true,
+        "open_time_kst": "2026-12-03T16:00:00+09:00",
+        "price_info": "5,000원 관람권 (선착순 1,000명 / 잔여 1,000매)",
+        "round_label": "무비싸다구 오픈"
+      }
+    ],
+    "summary": "5,000원 관람권 (선착순 1,000명 / 잔여 1,000매)",
+    "title": "<펭구와친구들> 2차 무비싸다구",
+    "updated_at_kst": "2026-12-02T23:03:17+09:00",
+    "web_url": "https://www.lottecinema.co.kr/NLCHS/Event/EventTemplateSpeedMulti?eventId=501210016926134"
   }
 }
