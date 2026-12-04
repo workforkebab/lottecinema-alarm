@@ -1014,5 +1014,77 @@
     "title": "<완벽한집> 무비싸다구",
     "updated_at_kst": "2026-12-04T01:27:36+09:00",
     "web_url": "https://www.lottecinema.co.kr/NLCHS/Event/EventTemplateSpeedMulti?eventId=501210016926135"
+  },
+  "501210016926136": {
+    "event_id": "501210016926136",
+    "image_urls": [
+      "https://cf.lottecinema.co.kr/Media/Event/9f45c63b6e5a425cb2af9d9c03a83f88.jpg"
+    ],
+    "mobile_url": "https://www.lottecinema.co.kr/NLCMW/Event/EventTemplateSpeedMulti?eventId=501210016926136",
+    "movie_title": "머지않아, 이별입니다",
+    "progress_end_date": "2026-12-13",
+    "progress_start_date": "2026-12-07",
+    "schedules": [
+      {
+        "notified_5m": false,
+        "notified_60m": false,
+        "notified_new": true,
+        "open_time_kst": "2026-12-07T11:00:00+09:00",
+        "price_info": "0원 관람권 (선착순 375명 / 잔여 375매) / 2,000원 관람권 (선착순 1,000명 / 잔여 1,000매)",
+        "round_label": "무비싸다구 오픈"
+      }
+    ],
+    "summary": "0원 관람권 (선착순 375명 / 잔여 375매) / 2,000원 관람권 (선착순 1,000명 / 잔여 1,000매)",
+    "title": "<머지않아이별입니다> 2차 무비싸다구",
+    "updated_at_kst": "2026-12-04T17:59:22+09:00",
+    "web_url": "https://www.lottecinema.co.kr/NLCHS/Event/EventTemplateSpeedMulti?eventId=501210016926136"
+  },
+  "501210016926137": {
+    "event_id": "501210016926137",
+    "image_urls": [
+      "https://cf.lottecinema.co.kr/Media/Event/248760eb851b4be4bac2e07417c507d5.jpg"
+    ],
+    "mobile_url": "https://www.lottecinema.co.kr/NLCMW/Event/EventTemplateSpeedMulti?eventId=501210016926137",
+    "movie_title": "미션산타",
+    "progress_end_date": "2026-12-15",
+    "progress_start_date": "2026-12-07",
+    "schedules": [
+      {
+        "notified_5m": false,
+        "notified_60m": false,
+        "notified_new": true,
+        "open_time_kst": "2026-12-07T14:00:00+09:00",
+        "price_info": "5,000원 관람권 (선착순 1,000명 / 잔여 1,000매)",
+        "round_label": "무비싸다구 오픈"
+      }
+    ],
+    "summary": "5,000원 관람권 (선착순 1,000명 / 잔여 1,000매)",
+    "title": "<미션산타> 무비싸다구",
+    "updated_at_kst": "2026-12-04T17:59:20+09:00",
+    "web_url": "https://www.lottecinema.co.kr/NLCHS/Event/EventTemplateSpeedMulti?eventId=501210016926137"
+  },
+  "501210016926138": {
+    "event_id": "501210016926138",
+    "image_urls": [
+      "https://cf.lottecinema.co.kr/Media/Event/9db5abd49763438caf8d57245e344458.jpg"
+    ],
+    "mobile_url": "https://www.lottecinema.co.kr/NLCMW/Event/EventTemplateSpeedMulti?eventId=501210016926138",
+    "movie_title": "헝거게임 50번째 추첨의 날",
+    "progress_end_date": "2026-12-13",
+    "progress_start_date": "2026-12-07",
+    "schedules": [
+      {
+        "notified_5m": false,
+        "notified_60m": false,
+        "notified_new": true,
+        "open_time_kst": "2026-12-07T16:00:00+09:00",
+        "price_info": "0원 관람권 (선착순 1,000명 / 잔여 1,000매) / 2,000원 관람권 (선착순 300명 / 잔여 300매)",
+        "round_label": "무비싸다구 오픈"
+      }
+    ],
+    "summary": "0원 관람권 (선착순 1,000명 / 잔여 1,000매) / 2,000원 관람권 (선착순 300명 / 잔여 300매)",
+    "title": "<헝거게임50번째추첨의날> 3차 무비싸다구",
+    "updated_at_kst": "2026-12-04T17:59:18+09:00",
+    "web_url": "https://www.lottecinema.co.kr/NLCHS/Event/EventTemplateSpeedMulti?eventId=501210016926138"
   }
 }
